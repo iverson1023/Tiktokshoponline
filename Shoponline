@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página de Vendas | VSL</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    .headline h1 {
+      font-size: 28px;
+      line-height: 1.3;
+      text-align: center;
+    }
+    .lead p {
+      font-size: 18px;
+      text-align: center;
+      color: #ddd;
+    }
+    .vsl {
+      background: #1c1c1c;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+    .vsl .video-placeholder {
+      width: 100%;
+      height: 380px;
+      background: #000;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #777;
+      font-size: 16px;
+    }
+    .story p, .pitch p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: #eaeaea;
+    }
+    .evidence {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .evidence .person {
+      background: #1c1c1c;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+    }
+    .evidence img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+    .product-images {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .product-images .product-slot {
+      background: #1c1c1c;
+      height: 160px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #777;
+      font-size: 14px;
+    }
+    .offer {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 14px;
+      text-align: center;
+    }
+    .offer h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .offer button {
+      background: #00e676;
+      color: #000;
+      border: none;
+      padding: 16px 28px;
+      font-size: 18px;
+      border-radius: 50px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .faq .question {
+      background: #1c1c1c;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 600px) {
+      .evidence, .product-images {
+        grid-template-columns: 1fr;
+      }
+      .vsl .video-placeholder {
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HEADLINE -->
+    <section class="headline">
+      <h1>Coloque aqui a Headline Principal do Seu Produto</h1>
+    </section>
+
+    <!-- VSL -->
+    <section class="vsl">
+      <div class="video-placeholder">
+        Espaço reservado para o VÍDEO VSL
+      </div>
+    </section>
+
+    <!-- LEAD -->
+    <section class="lead">
+      <p>Texto de lead curto e direto, preparando o visitante para a história.</p>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="story">
+      <p>
+        Aqui entra a história envolvente: problema, dor, identificação e transição
+        para a solução apresentada pelo produto.
+      </p>
+    </section>
+
+    <!-- PITCH -->
+    <section class="pitch">
+      <p>
+        Apresente o produto, explique como funciona e por que ele é diferente
+        de tudo que a pessoa já tentou.
+      </p>
+    </section>
+
+    <!-- EVIDÊNCIA / PROVA SOCIAL -->
+    <section class="evidence">
+      <div class="person">
+        <img src="https://via.placeholder.com/300x300" alt="Pessoa 1" />
+        <small>Resultado real de cliente</small>
+      </div>
+      <div class="person">
+        <img src="https://via.placeholder.com/300x300" alt="Pessoa 2" />
+        <small>Depoimento verdadeiro</small>
+      </div>
+      <div class="person">
+        <img src="https://via.placeholder.com/300x300" alt="Pessoa 3" />
+        <small>Transformação comprovada</small>
+      </div>
+    </section>
+
+    <!-- IMAGENS DO PRODUTO -->
+    <section class="product-images">
+      <div class="product-slot">Imagem do Produto</div>
+      <div class="product-slot">Imagem do Kit</div>
+      <div class="product-slot">Imagem em Uso</div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="offer">
+      <h2>Oferta Especial Por Tempo Limitado</h2>
+      <p>Descrição clara do que a pessoa recebe ao comprar agora.</p>
+      <button>Comprar Agora</button>
+    </section>
+
+    <!-- FAQ / Q&A -->
+    <section class="faq">
+      <div class="question">❓ Pergunta frequente #1</div>
+      <div class="question">❓ Pergunta frequente #2</div>
+      <div class="question">❓ Pergunta frequente #3</div>
+    </section>
+
+  </div>
+</body>
+</html>
